@@ -26,6 +26,8 @@ RUN groupadd --gid 10001 appgroup && \
     --shell /usr/sbin/nologin \
     appuser
 
+    
+
 COPY --chown=appuser:appgroup app/ ./app/
 
 USER appuser:appgroup
